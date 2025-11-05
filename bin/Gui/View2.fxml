@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Arc?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Gui.ViewController2">
+      <AnchorPane layoutX="-8.0" layoutY="-22.0" prefHeight="500.0" prefWidth="500.0">
+         <children>
+            <Button layoutX="219.0" layoutY="134.0" mnemonicParsing="false" onAction="#Top" text="Top">
+            <font>
+               <Font size="14.0" />
+            </font></Button>
+            <Button layoutX="208.0" layoutY="389.0" mnemonicParsing="false" onAction="#Bottom" text="Bottom">
+            <font>
+               <Font size="14.0" />
+            </font></Button>
+            <Button layoutX="388.0" layoutY="262.0" mnemonicParsing="false" onAction="#Right" text="Right">
+            <font>
+               <Font size="14.0" />
+            </font></Button>
+            <Button layoutX="58.0" layoutY="262.0" mnemonicParsing="false" onAction="#Left" text="Left">
+            <font>
+               <Font size="14.0" />
+            </font></Button>
+         <Label layoutX="202.0" layoutY="65.0" text="Scene 2">
+            <font>
+               <Font size="24.0" />
+            </font></Label>
+         <Arc fx:id="myArc" fill="#c6ff30" layoutX="263.0" layoutY="311.0" length="270.0" radiusX="32.0" radiusY="39.0" startAngle="45.0" stroke="BLACK" strokeType="INSIDE" type="ROUND" />
+         <Button layoutX="58.0" layoutY="453.0" mnemonicParsing="false" onAction="#switchScene1" text="Scene 1" textFill="#3205d7" />
+         <Button layoutX="160.0" layoutY="453.0" mnemonicParsing="false" onAction="#switchScene2" text="Scene 2" textFill="#b9c44b" />
+         <Button layoutX="262.0" layoutY="453.0" mnemonicParsing="false" onAction="#switchScene3" text="Scene 3" textFill="#e3145c" />
+         <Button layoutX="363.0" layoutY="453.0" mnemonicParsing="false" onAction="#switchScene4" text="Scene 4" textFill="#e8a600" />
+         </children>
+      </AnchorPane>
+ </AnchorPane>
